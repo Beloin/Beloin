@@ -20,7 +20,7 @@ Back-End for chat-edited PDFs and slideshows. Runs its own LLM harness: a Rust c
   <img src="https://raw.githubusercontent.com/Beloin/PDFGeneratorBack/master/docs/pdf_edit.png" />
 </div>
 
-## Golang Projects
+## Distributed Systems and Software Architecture
 
 ### [Distributed Contacts Server](https://github.com/Beloin/DistributedContactsServerPPD)
 
@@ -35,8 +35,6 @@ Example of `Server 1` connected with `Server 2`.
 
 Frontend usage:
 ![image](https://github.com/user-attachments/assets/f0c151f8-e30c-4020-afdf-676810494728)
-
-## C/C++ Based projects
 
 ### [Swarm Engine](https://github.com/Beloin/SwarmEngine)
 
